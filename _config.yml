@@ -1,0 +1,13 @@
+title: Eddie James Project - PM Portfolio
+description: Google Project Management Certificate Portfolio Project
+theme: minima
+show_downloads: false
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
