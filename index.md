@@ -19,7 +19,7 @@ title: PM Portfolio
 | **Duration** | 10 Weeks |
 | **Status** | Planning Phase Complete |
 
-This project structures the production of a 3-track themed EP under the stage name *Eddie James* (EJ), a DJ and producer who has plateaued in his production skills. Each track incorporates a specific **skill challenge** targeting sound design, arrangement, and sonic identity.
+This project structures the production of a 3-track themed EP under the stage name *Eddie James* (EJ), a DJ and producer seeking to push past his current skill set and expand his understanding and usage of built-in production tools. Each track incorporates a specific **skill challenge** targeting sound design, arrangement, and sonic identity.
 
 ---
 

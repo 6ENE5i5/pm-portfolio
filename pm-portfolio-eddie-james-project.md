@@ -28,10 +28,10 @@
 ## 1. Executive Summary
 
 ### Project Overview
-The Eddie James Project — Summer '26 EP is a 10-week project to produce a 3-track themed EP under the stage name *Eddie James* (EJ), a DJ and producer who has plateaued in his production skills. The project addresses EJ's growth in sound design, arrangement, and sonic identity through targeted skill challenges per track, while simultaneously serving as a real-world project management portfolio demonstrating end-to-end PM competency.
+The Eddie James Project — Summer '26 EP is a 10-week project to produce a 3-track themed EP under the stage name *Eddie James* (EJ), a DJ and producer seeking to push past his current skill set and expand his understanding and usage of built-in production tools. The project addresses EJ's growth in sound design, arrangement, and sonic identity through targeted skill challenges per track, while simultaneously serving as a real-world project management portfolio demonstrating end-to-end PM competency.
 
 ### Why This Project
-EJ is a quick learner who progressed from blank-screen paralysis to finished tracks within months. However, his tracks lack sonic identity — they are competently arranged but sonically generic, relying on presets and samples rather than original sound design. This project directly targets that plateau by constraining every track to a specific skill challenge that forces original sound creation.
+EJ is a quick learner who progressed from blank-screen paralysis to finished tracks within months. However, his tracks lack sonic identity — they are competently arranged but sonically generic, relying on presets and samples rather than original sound design. This project directly targets that growth opportunity by constraining every track to a specific skill challenge that forces original sound creation.
 
 ### PM Approach
 As PM, I own the process — not the creative output. All creative decisions belong to EJ. My role is to structure the work, manage risks, facilitate vendor relationships for artwork commissioning, track progress through weekly check-ins, and generate professional PM documentation throughout. I deliberately chose not to participate creatively (artwork, collaborative track) to avoid introducing bias and conflicting interests.
@@ -52,14 +52,14 @@ As PM, I own the process — not the creative output. All creative decisions bel
 ## 2. Project Charter
 
 ### 2.1 Project Purpose
-To structure and facilitate the production of a 3-track themed EP under EJ's stage name *Eddie James*, addressing his current production plateau through targeted skill challenges, while simultaneously serving as a real-world project management portfolio exercise.
+To structure and facilitate the production of a 3-track themed EP under EJ's stage name *Eddie James*, helping him push past his current skill set and expand his understanding and usage of built-in production tools through targeted skill challenges, while simultaneously serving as a real-world project management portfolio exercise.
 
 ### 2.2 Objectives & Success Criteria
 
 | # | Objective | Success Criterion |
 |---|---|---|
 | 1 | Produce a polished EP | 3 tracks mixed, mastered, and released on ≥1 platform within 10 weeks |
-| 2 | Break the plateau | Each track demonstrates its assigned skill challenge |
+| 2 | Push beyond current skill set | Each track demonstrates its assigned skill challenge |
 | 3 | Commission artwork | Cover + social media assets delivered via structured procurement process |
 | 4 | Expand artistic network | EJ collaborates with ≥1 visual artist + ≥1 external producer/musician/vocalist (optional) |
 | 5 | Simulate professional PM practice | Charter, WBS, Risk Register, Stakeholder Register, Status Reports, Retrospective all generated |

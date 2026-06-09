@@ -17,11 +17,11 @@
 ## 2. Project Purpose & Objectives
 
 ### Purpose
-To structure and facilitate the production of a three (3) track themed EP under EJ's stage name *Eddie James*, addressing his current production plateau through targeted skill challenges, while simultaneously serving as a real-world project management portfolio exercise.
+To structure and facilitate the production of a three (3) track themed EP under EJ's stage name *Eddie James*, helping him push past his current skill set and expand his understanding and usage of built-in production tools through targeted skill challenges, while simultaneously serving as a real-world project management portfolio exercise.
 
 ### Primary Objectives
 1. **Produce a polished EP** — 3 tracks, mixed and mastered, released on at least one distribution platform within 10 weeks.
-2. **Break the plateau** — Each track incorporates a specific skill challenge targeting EJ's growth in sound design, arrangement, and sonic identity.
+2. **Push beyond current skill set** — Each track incorporates a specific skill challenge targeting EJ's growth in sound design, arrangement, and sonic identity.
 3. **Commission artwork** — Secure original cover art and social media assets through a structured artist engagement demonstrating procurement and vendor management.
 4. **Expand artistic network** — EJ collaborates with at least one visual artist and one additional producer/musician/vocalist (Track 4, optional).
 5. **Simulate professional PM practice** — All planning, tracking, and closing documentation generated as portfolio artifacts for Google Project Management certificate.
