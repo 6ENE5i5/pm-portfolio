@@ -111,8 +111,9 @@ Credit placement: [e.g., streaming platform metadata, social media posts, Bandca
 ## 7. Warranties
 
 **The Artist warrants that:**
-- The artwork is original and does not infringe on any third-party intellectual property.
+- The artwork is original and does not infringe on any third-party intellectual property, including elements sourced by generative means ("Gen AI").  
 - They have the right to grant the rights described in this agreement.
+- Artist assumes full responsibility and declares                                                                                                                                                                                                                                                                                                                 
 
 **The Commissioner warrants that:**
 - They will not use the artwork for any purpose outside the scope of this agreement without additional written consent.

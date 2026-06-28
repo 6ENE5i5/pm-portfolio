@@ -2,15 +2,15 @@
 
 ## 1. Project Overview
 
-| Field                                     | Detail                                 |
-| ----------------------------------------- | -------------------------------------- |
-| **Project Name**                          | Eddie James Project — Summer '26 EP    |
-| **Project Manager**                       | Jerodd Cunanan                         |
-| **Project Sponsor / Primary Stakeholder** | Eddie James (EJ)                       |
-| **Project Start Date**                    | [TBD — Proposed: June 2026]            |
-| **Project End Date**                      | [TBD — Proposed: ~10 weeks from start] |
-| **Document Status**                       | DRAFT — Pending stakeholder sign-off   |
-| **Last Updated**                          | 2026-06-06                             |
+| Field                                     | Detail                                          |
+| ----------------------------------------- | ----------------------------------------------- |
+| **Project Name**                          | Eddie James Project — Summer '26 EP: "ISOLINES" |
+| **Project Manager**                       | Jerodd Cunanan                                  |
+| **Project Sponsor / Primary Stakeholder** | Eddie James (EJ)                                |
+| **Project Start Date**                    | Sunday - June 28, 2026                          |
+| **Project End Date**                      | Sunday - September 6, 2026                      |
+| **Document Status**                       | DRAFT — Pending stakeholder sign-off            |
+| **Last Updated**                          | 2026-06-28                                      |
 
 ---
 

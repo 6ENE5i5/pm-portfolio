@@ -71,11 +71,11 @@
 
 ## 6. Deliverables & Specs
 
-| # | Deliverable | Dimensions | Format | Notes |
-|---|---|---|---|---|
-| 1 | EP Cover Art | 3000×3000px min | PNG + source file | Must look good thumbnail-size and full-res |
-| 2 | Social Media Asset 1 | 1080×1080px | PNG | Instagram post format |
-| 3 | Social Media Asset 2 | 1080×1920px | PNG | Instagram story / promo banner |
+| #   | Deliverable          | Dimensions      | Format            | Notes                                      |
+| --- | -------------------- | --------------- | ----------------- | ------------------------------------------ |
+| 1   | EP Cover Art         | 3000×3000px min | PNG + source file | Must look good thumbnail-size and full-res |
+| 2   | Social Media Asset 1 | 1080×1080px     | PNG               | Instagram post format                      |
+| 3   | Social Media Asset 2 | 1080×1920px     | PNG               | Instagram story / promo banner             |
 
 ---
 
